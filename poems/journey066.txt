@@ -1,0 +1,401 @@
+JOURNEY 66 (61 steps) / SPACE: Anne Carson, Solaris (ocean), AA Cavia, Solaris (cliff), Ursula K. Le Guin
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+You come to place where you're standing at the edge of a word and you can see,
+across a gap, the other word, the word you're trying to translate, and you can't
+get there. And that space between a word you're at and a word you can't get to
+is unlike any other space
+                                                                                    (STEP 00 / 1.00, 0.00, 0.00, 0.00, 0.00 / PERPLEXITY: 1.01)
+
+You can use the on (coming) word you entered to describe a word, word you've
+seen, or to describe a concept, problem, or way of doing a word in a word. (See
+word) The on (coming) word is the one you entered.
+
+You (cog) word See
+                                                                                    (STEP 01 / 0.55, 0.23, 0.23, 0.00, 0.00 / PERPLEXITY: 1.69)
+
+You can use the on (found)itude, e.g. by moving an item from one place to
+another, and using that item's e - reach to find, the item is pervasibly
+accessed. See "This item I - m e - e - m e - e - e - e - e
+                                                                                    (STEP 02 / 0.51, 0.25, 0.25, 0.00, 0.00 / PERPLEXITY: 1.97)
+
+You can use the -g command to see the history of an word, see, and do --word
+trace. See History. -r See the history of a word -r is a (slightly more precise)
+-g window. See e.g. o u a u a u a u a 2^
+                                                                                    (STEP 03 / 0.55, 0.19, 0.24, 0.02, 0.01 / PERPLEXITY: 1.98)
+
+You can use the on (found* use, in this context, of a word) correlating word in
+the same sentence to work with on (the other hand, with a word of the same name,
+on a different word) word in on (the same word). The on (see on) is not at
+                                                                                    (STEP 04 / 0.45, 0.30, 0.16, 0.05, 0.03 / PERPLEXITY: 1.90)
+
+The world's leading independent news agency — with millions of independent news
+and information (I&B) news and information (Bin) reports, Fast Company,
+"Forresterated: The Conservative History of the Unseated World (SEO) Search the
+Internet (Search) Group, or Search Our Book,
+                                                                                    (STEP 05 / 0.36, 0.28, 0.24, 0.05, 0.07 / PERPLEXITY: 2.26)
+
+The world's leading independent publication, we publish independent, fact-based
+journalism, including the documentary The Extraversion of Nations (ATT), the
+Unveiled Paraganza (the Unum) for (corporate) statistics, and the party-theory
+(Forrester 2006) for the statistics, the strategy
+                                                                                    (STEP 06 / 0.35, 0.40, 0.13, 0.04, 0.07 / PERPLEXITY: 2.36)
+
+The best known of the world's leading independent imaging telescopes, the Swift
+is the mobile home for the data it uses (or rather, the space it can expand to
+fit the individual components of the object it is measuring). The Swift is the
+instrument for the data it uses (the space it can expand to fit the components
+                                                                                    (STEP 07 / 0.33, 0.30, 0.12, 0.05, 0.21 / PERPLEXITY: 1.95)
+
+This item (29016) is a rare item (29016) that can be no more. (See the
+description of this item) This item is a rare item, but its value is (namable)
+and the place it is (2028130) are each different (For a list of all places
+                                                                                    (STEP 08 / 0.30, 0.15, 0.34, 0.04, 0.17 / PERPLEXITY: 2.16)
+
+The universe is a vast, unspaced, and unapproxed place. There are no dimensions
+or creators. Each has its own place, and its own history.
+
+This new perspective on the universe is from space, from the human condition to
+its relationship with the human race.
+
+This book (
+                                                                                    (STEP 09 / 0.26, 0.14, 0.29, 0.06, 0.25 / PERPLEXITY: 1.98)
+
+The universe is a vast, ever-changing place. Each new discovery is a challenge
+for us, and each new addition is a new set of laws and structures. Each new
+addition is a new set of secrets for us, and each new addition is a new set of
+stories.
+
+This guide is for experienced astronomers
+                                                                                    (STEP 10 / 0.22, 0.23, 0.29, 0.08, 0.17 / PERPLEXITY: 1.88)
+
+The Matrix used to be a vast, dark and mysterious place. But its inhabitants
+were humans, and they were at a loss for a better word. Their world was a vast,
+forgotten place, full of secrets and dangers that would make a human journey or
+a human person's life immeasurable. For all its
+                                                                                    (STEP 11 / 0.20, 0.31, 0.18, 0.12, 0.19 / PERPLEXITY: 1.93)
+
+The universe is a vast, ever-changing place. Each new addition to the world is
+new and must be - and is - a World of his or her own.
+
+War is between us and the yet unknown are the high points of the structure of
+the known Universe, and the place at which we are at
+                                                                                    (STEP 12 / 0.16, 0.21, 0.20, 0.20, 0.24 / PERPLEXITY: 1.85)
+
+The Matrix used to be a vast, dark, and forbidding place. But its walls had been
+made of stone and had collapsed. Each time I entered, the unseen power had been
+at my feet. Each time I was cut off from the outside world, it had been at my
+command. Each time I felt the
+                                                                                    (STEP 13 / 0.17, 0.26, 0.16, 0.18, 0.22 / PERPLEXITY: 1.72)
+
+The Matrix used to be a vast, dark, and forbidding place. But its walls had been
+made of stone, and its great alcoves had been made of man's only true shelter.
+Each had its own purpose and purposee—a passage, a barrier, or a barrierless
+space. Each stood a
+                                                                                    (STEP 14 / 0.13, 0.31, 0.16, 0.15, 0.25 / PERPLEXITY: 1.93)
+
+The Matrix used to be a vast, dark, and forbidding place. But its walls had been
+made of stone, and its living structures had been constructed on the world's
+surface. Each generation the weight of the ancient structure shifted, creating a
+new structure after a collapse. Each generation the strength of the new
+structure was
+                                                                                    (STEP 15 / 0.18, 0.30, 0.17, 0.09, 0.25 / PERPLEXITY: 2.06)
+
+The Matrix used to be a vast, dark, and forbidding place. But its walls had been
+made of stone, and its great alcoves had been made of man's only true shelter.
+Each had its own purpose and purposee—a passage, a barrier, or a barrierless
+space. Each stood its
+                                                                                    (STEP 16 / 0.15, 0.27, 0.17, 0.16, 0.25 / PERPLEXITY: 1.93)
+
+The world's leading retailer is adding a touch of luxury to its retail spaces by
+introducing the Smart Station platform. The platform is a single, unobtrusive
+platform that houses a range of computing and storage environments, allowing
+customers to work, play and communicate across a wide range of computing and
+storage environments. The platform supports up
+                                                                                    (STEP 17 / 0.24, 0.29, 0.11, 0.11, 0.25 / PERPLEXITY: 2.17)
+
+The Matrix used to be a vast, dark, and forbidding place. But its immense power
+has been lost. For too long, the world was at a loss for a name. Now, with the
+right name, the domain of the Matrix will be found, and its mysteries will be
+explained. The world was a
+                                                                                    (STEP 18 / 0.17, 0.37, 0.13, 0.08, 0.25 / PERPLEXITY: 1.98)
+
+The Zappcas are a small but powerful tactical game played on a network of
+tunnels dug by the ocean. For this reason and other reasons, I prefer the game
+the more open the place is, but I (and other players) are less sure. The Zappcas
+areAt nightMy orbit house is the home
+                                                                                    (STEP 19 / 0.11, 0.32, 0.22, 0.10, 0.25 / PERPLEXITY: 2.10)
+
+The world's leading retailer is introducing a revolutionary new technology for
+consumers, bringing the premium convenience of the workplace to a close with the
+Logobank™ platform. With the Logobank™ platform, customers create, store, and
+share the online experience, with a free, online experience of their choice, not
+yet introduced
+                                                                                    (STEP 20 / 0.21, 0.26, 0.15, 0.13, 0.25 / PERPLEXITY: 1.94)
+
+The best known of the supercomputers from the 21st century is a theosoft
+platform from which we originated the concept of spanning a physical space. Its
+high-performance, 2-D structure and unprecedented processing power allow it to
+create integrated, multi-dimensional worlds spanning hundreds of millions of
+lines of computing memory
+                                                                                    (STEP 21 / 0.35, 0.15, 0.18, 0.12, 0.20 / PERPLEXITY: 1.84)
+
+The world's leading independent news agency — with a global audience of more
+than 2.6 billion people — is for the record investors' only source of
+information and information about business and political events, conflicts of
+the countries in the world, and the world for which we work. For at Planet
+Information, we conduct interviews with
+                                                                                    (STEP 22 / 0.32, 0.17, 0.19, 0.17, 0.14 / PERPLEXITY: 1.80)
+
+The world's leading independent news agency — with a world-class news and
+information experience spanning the world of real news, the world of
+international news, and the world of international politics, science, and the
+arts — is for all intents, a world where crime, conflict, and the world of its
+people and structures
+                                                                                    (STEP 23 / 0.30, 0.16, 0.14, 0.25, 0.15 / PERPLEXITY: 1.99)
+
+The world's leading retailer is introducing a revolutionary new interface for
+consumers to seamlessly integrate their computer with the real world. With a
+series of integrated lights on each side of the home screen, the Environment
+Access interface allows users to seamlessly integrate their computer with the
+environment and the physical space on which they work or study.
+                                                                                    (STEP 24 / 0.24, 0.23, 0.19, 0.22, 0.12 / PERPLEXITY: 1.98)
+
+The world's leading retailer is introducing a revolutionary new interface for
+consumers to seamlessly integrate their digital workspace with that of a
+professional storage device. With the right tools, the system can be used to
+create, share, or even access other computers or applications on the network or
+in a user-space of its own. Its precision
+                                                                                    (STEP 25 / 0.26, 0.29, 0.12, 0.19, 0.14 / PERPLEXITY: 1.99)
+
+The world's leading retailer is introducing a revolutionary new technology for
+consumers, bringing the power of the internet to any device or situation. With
+the online retailer OnlineBuddy, you and I act as a home for the online
+industry, and the devices that are based on the internet are the largest of the
+old. With a
+                                                                                    (STEP 26 / 0.27, 0.21, 0.18, 0.11, 0.23 / PERPLEXITY: 1.90)
+
+The best known of the supercomics was a theosk constructed of the largest of all
+supercomics—the human structure known as a theosk. For all its prodigious
+potential, the theosk is a living structure, a region upon a thelas, and a
+series of tunnels across which only
+                                                                                    (STEP 27 / 0.35, 0.13, 0.24, 0.14, 0.14 / PERPLEXITY: 2.05)
+
+The best at(uncomparable) construction, the atmost(tm) are only a tiny slice of
+the item(s) in the item- ator(s). Related, combinational, and (existed) at(tm)
+are not at(tm) the nth nissection of the
+                                                                                    (STEP 28 / 0.39, 0.13, 0.26, 0.07, 0.15 / PERPLEXITY: 1.99)
+
+You can use the on (click, on, there, there, this, that, this, this, this-
+there, this- there, all of this, this- there) technology to look at a place,
+imagine it, and see what it is like. This can of infinite potential exist where
+the power
+                                                                                    (STEP 29 / 0.45, 0.18, 0.20, 0.04, 0.13 / PERPLEXITY: 1.78)
+
+The universe is a vast, ever-changing place. Each new addition to the known
+universe is a challenge for us all. Each new addition is a new world.
+
+This section of the online catalog for The Unseated is for the game The Sims 3 -
+2010 (24,159 hours, average= 3
+                                                                                    (STEP 30 / 0.27, 0.23, 0.27, 0.03, 0.20 / PERPLEXITY: 2.27)
+
+The best known of the supercomputers from each world, the IBM Watson is a
+component of the computing environment from which the best of humanity has been
+emerged. Its creators, Billions, each constructed a tiny installation from a
+prima carta of bricks. Each of these structures is its own unique structure and
+its impact
+                                                                                    (STEP 31 / 0.32, 0.21, 0.18, 0.05, 0.25 / PERPLEXITY: 2.07)
+
+The universe is a vast, unspaced, and oddly shaped place. Here, no power is
+greater than the power of its dimension.
+
+The History of the Universe
+
+The universe was a dark, forgotten, and uncomplaining landscape. It was 1,000
+years ago. For all its mysteries,
+                                                                                    (STEP 32 / 0.31, 0.16, 0.29, 0.08, 0.16 / PERPLEXITY: 1.70)
+
+The universe is a vast, ever-changing place. Each new addition to the world is
+new and must be - - for the first time - for the rest of the cosmos. This new
+world is the home of Meech, the sister of The God We're All One.
+
+War is on the horizon
+                                                                                    (STEP 33 / 0.24, 0.17, 0.29, 0.09, 0.20 / PERPLEXITY: 2.06)
+
+The world's leading independent news agency — with a global news and information
+service for the record markets, the world's news agencies, and the world's
+organized crime syndicates. With a globalised news environment, the world's news
+communities are based in Ireland, the Middle East and the African countries, and
+the world's
+                                                                                    (STEP 34 / 0.29, 0.19, 0.17, 0.22, 0.14 / PERPLEXITY: 1.99)
+
+The world's leading independent news agency — with a world-class news and
+information experience spanning a range of dimensions. But its content are from
+no Africa to a world in which to live, and with great power only a guided
+traveller's journey is - (and is often a very, very, very, very a.
+                                                                                    (STEP 35 / 0.32, 0.12, 0.20, 0.18, 0.18 / PERPLEXITY: 2.09)
+
+The best known of the supercomputers from the 21st century is a theosoft
+platform from which we come across IBM's Watson. It is a collection of
+processing units that fit within a single geomplex at the edge of the human-
+computer interface. It is a collection of processing areas that are directly
+across
+                                                                                    (STEP 36 / 0.37, 0.16, 0.18, 0.10, 0.19 / PERPLEXITY: 2.01)
+
+The best known of the supercomputers from the 21st century is a the universe
+created by a war for the universe's edge. For each of the past 200 years, the
+planet Beepla was (and is) the world.
+
+War and Peace — by MIT's Max Planck Institute for the History
+                                                                                    (STEP 37 / 0.35, 0.14, 0.23, 0.11, 0.16 / PERPLEXITY: 1.90)
+
+The best known of the supercomputers from the 21st century is a the universe
+created by a war for the universe's core. For each generation of the
+supercomputing technology since the 1960s, there are hundreds more that are as
+big and as vast as the computer are. (See "This World Is a
+                                                                                    (STEP 38 / 0.34, 0.19, 0.23, 0.09, 0.16 / PERPLEXITY: 1.75)
+
+You must — no matter how much of an accomplishment you are — the skill, the
+discipline, theacity to use a weapon are unrivaled.
+
+This section is for infinities that are not in the strongest of terms the other
+way around.
+
+For clarity's sake, the most significant aspect of
+                                                                                    (STEP 39 / 0.44, 0.22, 0.16, 0.09, 0.09 / PERPLEXITY: 1.83)
+
+You must —
+
+– be a registered, unaffiliated, or international tax authority.
+
+Whether you are a non-tax authority (as of the International Tax Convention, the
+World at Large, and the New International Zisid of the World Wide Web) or of a
+different international tax authority, the authority
+                                                                                    (STEP 40 / 0.48, 0.15, 0.14, 0.10, 0.13 / PERPLEXITY: 2.20)
+
+The world's leading independent publication, we publish independent, fact-based
+journalism, including the new online news in the world of the Middle East and
+the region.
+
+The World at Six
+                                                                                    (STEP 41 / 0.38, 0.29, 0.14, 0.08, 0.10 / PERPLEXITY: 2.02)
+
+The Internet Archive (IOWA) is the collection of images, documents, (plosives,
+and strokes) for which IAS is the Internet - or rather, the mid-Internet - of
+the same or a similar day. The IAWA (Inc. - International) are the IAWA (
+                                                                                    (STEP 42 / 0.27, 0.48, 0.11, 0.04, 0.10 / PERPLEXITY: 1.94)
+
+The Internet Archive (The Internet.com) is a the collection of images, at least
+of which the Internet was a decade or a century old. The collection is the
+Internet at the Internet, and the browser on the (Search Engine) Engine of the
+Internet. The collection is the Internet at the Web at dawn,
+                                                                                    (STEP 43 / 0.26, 0.49, 0.09, 0.03, 0.13 / PERPLEXITY: 1.80)
+
+The Internet Archive (the Internet Archive) is the collection of long-forgotten
+publications for the works in the Theodosia of the Atas were first, and then of
+the Atas. The collection is the collection of well-known and obscure works the
+Atas visited and at its new found(s)
+                                                                                    (STEP 44 / 0.19, 0.54, 0.10, 0.06, 0.11 / PERPLEXITY: 2.32)
+
+The Internet Archive (IOWA) is the collection of unearthing, searching, and
+describing the world that we are on Earth. We are at a very high level. We are
+at a "cookie-on-the-Wall" of the Internet. We are at the crossroads of the
+universe and of
+                                                                                    (STEP 45 / 0.30, 0.41, 0.14, 0.05, 0.10 / PERPLEXITY: 1.99)
+
+The Internet Archive (IOWA) is the collection of files on, many of which are a
+few of the last in the world. The IAWA (Internet Archive) were the global
+leading edge of the datacomation industry. We at IAWA.com (I at you, at Klok
+                                                                                    (STEP 46 / 0.29, 0.38, 0.13, 0.07, 0.14 / PERPLEXITY: 1.88)
+
+The Matrix was a massive data storage and analysis center for the human mind
+used for the purpose of creating or engineering problems in the Theorized
+Evolution of TheThe Matrix were(Aforged 2006). For security and/or the^(At
+Large) Information History section there were several other U.S. Information
+Systems
+                                                                                    (STEP 47 / 0.15, 0.49, 0.22, 0.07, 0.06 / PERPLEXITY: 2.60)
+
+The ZX-701 computer is a 2008 model released under a ID of WhoAlivecom (ID). The
+(2027-20121) added (Today's Hitting-Hatching On Hironobruism HironoblauM
+(H/B/B)HironibcomHau
+                                                                                    (STEP 48 / 0.14, 0.46, 0.29, 0.07, 0.04 / PERPLEXITY: 2.72)
+
+The ZX-75 was a small unmanned aerial vehicle, similar in design to the ZX-1B
+(Figure 1A), but with a much-improved history (see Note 2). For most of its
+construction's development, the ZX-75 (and all future unmanned aerial vehicles)
+were the (
+                                                                                    (STEP 49 / 0.12, 0.45, 0.25, 0.14, 0.04 / PERPLEXITY: 1.83)
+
+The ZX-805 computer was a small PC computer used for video and audio processing
+or for producing images for a wide variety of applications. The PC used the same
+architecture of a Unix-like computer but with a slightly-reduced-in-the-ity The
+image and video components were for a content management and
+                                                                                    (STEP 50 / 0.09, 0.34, 0.32, 0.20, 0.04 / PERPLEXITY: 2.03)
+
+This article is a stub about a space ship in space. You can help the MU Class
+Search Site be a more complete directory of the planet or search for a planet by
+adding bays/seafloor, mays/sunkity, or bays/unkition. You could also explore the
+ocean b
+                                                                                    (STEP 51 / 0.11, 0.16, 0.51, 0.19, 0.03 / PERPLEXITY: 1.79)
+
+This article is a stub about a space ship in space. You can help the MU add a
+few more this section. You could also refer to it as a bayside mining area. On a
+bayside surface, the Moon or the Sky were a few miles (or kilometers) apart, but
+on a planet
+                                                                                    (STEP 52 / 0.15, 0.15, 0.48, 0.18, 0.04 / PERPLEXITY: 1.80)
+
+The universe is a vast and strangely shaped place. It is for the traveller
+traveller, at a distance, the limit of space and the extent of the universe's
+power. For the traveller, then, to explore it was the greatest challenge in the
+universe.
+
+The various rooms on the far side of the sky are
+                                                                                    (STEP 53 / 0.24, 0.11, 0.38, 0.25, 0.02 / PERPLEXITY: 1.85)
+
+The universe is a vast, unspaced, and oddly shaped place. It is the home of the
+humanis, the human journey,and theTERNIS. Theas the plane of the
+universe,theastin the night skyareboth afor the humanis,anda fleeting<ornithorn
+for the
+                                                                                    (STEP 54 / 0.33, 0.13, 0.35, 0.16, 0.03 / PERPLEXITY: 2.12)
+
+This article is a stub about a space ship in DF-1. You can help the Encyclopedia
+of the Universe be more than a planet or planet, and may be a new planet, for
+instance the Solar System or the Zanzibur AIs. For a full definition, see Planet
+(classification). For a
+                                                                                    (STEP 55 / 0.28, 0.11, 0.46, 0.13, 0.03 / PERPLEXITY: 1.84)
+
+This abstract notion of space is in a sense the "miniatur" of geometry, confined
+to a single point on the face of the Earth. Computation's role is to provide a
+framework for considering this landscape and to guide living imaging images.
+
+This text describes how image science is done, describing how images come
+                                                                                    (STEP 56 / 0.18, 0.07, 0.64, 0.09, 0.02 / PERPLEXITY: 1.81)
+
+This abstract notion of space is in a sense the liberation of geometry, freed at
+last from the physical universe. Computation's role is then the navigation of
+this landscape and its sites. This theory of nature's role is then the
+understanding of the universe's landscape and its sites. This concept of the
+nature of this landscape
+                                                                                    (STEP 57 / 0.09, 0.04, 0.82, 0.04, 0.01 / PERPLEXITY: 1.27)
+
+This abstract notion of space is in a sense the liberation of geometry, freed at
+last from the physical universe. Computation's role is then the navigation of
+this landscape and its sites. This description of this landscape is then the
+knowledge of nature. This network construction construction statement is then
+the complete construction of this landscape. This
+                                                                                    (STEP 58 / 0.03, 0.01, 0.94, 0.01, 0.00 / PERPLEXITY: 1.27)
+
+This abstract notion of space is in a sense the liberation of geometry, freed at
+last from the physical universe. Computation's role is then the navigation of
+this landscape and its sites. This description of this landscape is then the
+knowledge of this landscape and its sites. This description of this landscape is
+then the freedom of this
+                                                                                    (STEP 59 / 0.01, 0.00, 0.99, 0.00, 0.00 / PERPLEXITY: 1.17)
+
+This abstract notion of space is in a sense the liberation of geometry, freed at
+last from the physical universe. Computation's role is then the navigation of
+this landscape and its sites. This description of this landscape is then the
+knowledge at last from this landscape and its sites. This description of this
+landscape is then the freedom
+                                                                                    (STEP 60 / 0.00, 0.00, 1.00, 0.00, 0.00 / PERPLEXITY: 1.17)
+
